@@ -1,2 +1,2 @@
 # Introduction
-This is a WordPress plugin to allow members to sign up to something. This is expecailly useful with WP-Members however it works irrespective of how people have logged in to the WordPress site. Forms can be cre
+This is a WordPress plugin to allow members to sign up to something. This is expecially useful with WP-Members however it works irrespective of how people have logged in to the WordPress site. Forms can be created by anyone with editor privileges.
